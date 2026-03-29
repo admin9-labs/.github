@@ -1,53 +1,49 @@
 # Admin9 Labs
 
-**SaaS starter kits, auth infrastructure, and developer tools for modern Laravel teams.**
+Open source building blocks for Laravel SaaS products, auth systems, and admin tooling.
 
-Admin9 Labs builds practical open source foundations for shipping production-ready SaaS products faster.  
-Our work focuses on Laravel, Blade, Vue, API backends, admin interfaces, and OpenID Connect.
+We build practical foundations for teams that want to ship faster without starting from a blank repository every time. Our work focuses on Laravel, Blade, Vue, APIs, authentication, and reusable developer tooling.
 
-## Core Focus
+## What We Build
 
 - SaaS starter kits
-- Admin dashboards and UI building blocks
-- OpenID Connect client and server infrastructure
-- API-first backend foundations
-- Developer productivity tooling
+- Admin dashboards and UI component libraries
+- OpenID Connect client and server packages
+- API-first Laravel backends
+- Developer tooling for better delivery workflows
 
 ## Featured Repositories
 
 ### [admin9-api](https://github.com/admin9-labs/admin9-api)
-Laravel 12 REST API starter kit with JWT auth, RBAC, service-layer architecture, audit events, and tests.
+Production-ready Laravel 12 REST API scaffold with JWT authentication, RBAC, service-layer architecture, audit events, and tests.
 
 ### [admin9-web](https://github.com/admin9-labs/admin9-web)
-Frontend SPA starter designed to work with `admin9-api`.
+SPA frontend starter designed to pair cleanly with `admin9-api`.
 
 ### [blade-daisyui](https://github.com/admin9-labs/blade-daisyui)
-Reusable Blade components for DaisyUI 5 with a clean, framework-friendly approach.
+Blade components for DaisyUI 5 with framework-friendly wrappers and production-oriented examples.
 
 ### [laravel-oidc-client](https://github.com/admin9-labs/laravel-oidc-client)
-OpenID Connect client for Laravel with Authorization Code Flow and PKCE.
+Laravel OpenID Connect client with Authorization Code Flow and PKCE for SSO and modern app authentication.
 
 ### [laravel-oidc-server](https://github.com/admin9-labs/laravel-oidc-server)
-OpenID Connect server for Laravel Passport with Discovery, JWKS, UserInfo, Introspection, Revocation, and logout flows.
+OpenID Connect server for Laravel Passport with Discovery, JWKS, UserInfo, Token Introspection, Revocation, and RP-Initiated Logout.
 
 ### [laravel-scramble-extensions](https://github.com/admin9-labs/laravel-scramble-extensions)
-Extensions for Laravel Scramble to generate better business-oriented OpenAPI documentation.
+Extensions for Laravel Scramble focused on business-oriented OpenAPI output and request/response conventions.
 
-## Principles
+## Why Teams Use Admin9 Labs
 
-We build for teams that want:
-
-- faster project setup
-- production-oriented defaults
-- reusable authentication infrastructure
-- clean and maintainable architecture
-- less boilerplate, more delivery
+- Faster project setup with production-oriented defaults
+- Reusable authentication and identity infrastructure
+- Cleaner architecture with less repeated boilerplate
+- Better starting points for internal tools and SaaS products
 
 ## Links
 
 - Website: [admin9.dev](https://admin9.dev)
-- Organization: [github.com/admin9-labs](https://github.com/admin9-labs)
+- GitHub Organization: [github.com/admin9-labs](https://github.com/admin9-labs)
 
 ---
 
-Building open source infrastructure for modern SaaS development.
+Modern Laravel foundations for teams that want to deliver faster.
