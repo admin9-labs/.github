@@ -1,46 +1,39 @@
 # Admin9 Labs
 
-Open source building blocks for Laravel SaaS products, auth systems, and admin tooling.
+Admin9 Labs builds SaaS products, full-stack application scaffolds, identity infrastructure, and reusable Laravel extensions for modern teams.
 
-We build practical foundations for teams that want to ship faster without starting from a blank repository every time. Our work focuses on Laravel, Blade, Vue, APIs, authentication, and reusable developer tooling.
+## ADMIN9 SaaS Products
 
-## What We Build
+ADMIN9 is available in two product editions:
 
-- SaaS starter kits
-- Admin dashboards and UI component libraries
-- OpenID Connect client and server packages
-- API-first Laravel backends
-- Developer tooling for better delivery workflows
+- **Single-tenant edition** for SaaS products that operate in one application workspace.
+- **Multi-tenant edition** for SaaS products that require tenant workspaces, memberships, roles, and tenant-aware billing.
 
-## Featured Repositories
+The product repositories are private. Visit [admin9.dev](https://admin9.dev) for product information and [docs.admin9.dev](https://docs.admin9.dev) for documentation.
 
-### [admin9-web](https://github.com/admin9-labs/admin9-web)
-Production-oriented SPA frontend starter.
+## ADMIN9 Application Scaffold
 
-### [blade-daisyui](https://github.com/admin9-labs/blade-daisyui)
-Blade components for DaisyUI 5 with framework-friendly wrappers and production-oriented examples.
+An API-first, three-repository scaffold for separately developed and deployed application surfaces.
 
-### [laravel-oidc-client](https://github.com/admin9-labs/laravel-oidc-client)
-Laravel OpenID Connect client with Authorization Code Flow and PKCE for SSO and modern app authentication.
+| Repository | Role | Primary stack |
+| --- | --- | --- |
+| [admin9-api-laravel](https://github.com/admin9-labs/admin9-api-laravel) | Backend for admin and member APIs, authentication, RBAC, audit logs, and OpenAPI contracts | Laravel, PHP |
+| [admin9-web](https://github.com/admin9-labs/admin9-web) | Admin console with permission-aware navigation and API integration | Vue 3, TypeScript, Arco Design |
+| [admin9-unibest](https://github.com/admin9-labs/admin9-unibest) | Member-facing H5 and WeChat Mini Program client | Vue 3, TypeScript, uni-app, Wot UI |
 
-### [laravel-oidc-server](https://github.com/admin9-labs/laravel-oidc-server)
-OpenID Connect server for Laravel Passport with Discovery, JWKS, UserInfo, Token Introspection, Revocation, and RP-Initiated Logout.
+Both client repositories integrate with the API and OpenAPI contracts provided by `admin9-api-laravel`.
 
-### [laravel-scramble-extensions](https://github.com/admin9-labs/laravel-scramble-extensions)
-Extensions for Laravel Scramble focused on business-oriented OpenAPI output and request/response conventions.
+## Extensions
 
-## Why Teams Use Admin9 Labs
+| Repository | Area | Purpose |
+| --- | --- | --- |
+| [laravel-oidc-client](https://github.com/admin9-labs/laravel-oidc-client) | Identity | OpenID Connect client for Laravel with Authorization Code Flow and PKCE |
+| [laravel-oidc-server](https://github.com/admin9-labs/laravel-oidc-server) | Identity | OpenID Connect server capabilities for Laravel Passport |
+| [blade-daisyui](https://github.com/admin9-labs/blade-daisyui) | UI | Reusable Blade components for DaisyUI 5 |
+| [laravel-scramble-extensions](https://github.com/admin9-labs/laravel-scramble-extensions) | API documentation | Scramble support for Mitoop response, form-request, and query-builder conventions |
 
-- Faster project setup with production-oriented defaults
-- Reusable authentication and identity infrastructure
-- Cleaner architecture with less repeated boilerplate
-- Better starting points for internal tools and SaaS products
+## Documentation
 
-## Links
-
-- Website: [admin9.dev](https://admin9.dev)
-- GitHub Organization: [github.com/admin9-labs](https://github.com/admin9-labs)
-
----
-
-Modern Laravel foundations for teams that want to deliver faster.
+- [ADMIN9 website](https://admin9.dev)
+- [ADMIN9 documentation](https://docs.admin9.dev)
+- [Documentation source](https://github.com/admin9-labs/admin9-docs)
