@@ -14,11 +14,8 @@ We build practical foundations for teams that want to ship faster without starti
 
 ## Featured Repositories
 
-### [admin9-api](https://github.com/admin9-labs/admin9-api)
-Production-ready Laravel 12 REST API scaffold with JWT authentication, RBAC, service-layer architecture, audit events, and tests.
-
 ### [admin9-web](https://github.com/admin9-labs/admin9-web)
-SPA frontend starter designed to pair cleanly with `admin9-api`.
+Production-oriented SPA frontend starter.
 
 ### [blade-daisyui](https://github.com/admin9-labs/blade-daisyui)
 Blade components for DaisyUI 5 with framework-friendly wrappers and production-oriented examples.
