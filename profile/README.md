@@ -1,6 +1,6 @@
 # Admin9 Labs
 
-Admin9 Labs builds SaaS products, full-stack application scaffolds, identity infrastructure, and reusable Laravel extensions for modern teams.
+Admin9 Labs builds SaaS products, full-stack application scaffolds, mobile foundations, identity infrastructure, and reusable Laravel extensions for modern teams.
 
 ## ADMIN9 SaaS Products
 
@@ -22,6 +22,10 @@ An API-first, three-repository scaffold for separately developed and deployed ap
 | [admin9-unibest](https://github.com/admin9-labs/admin9-unibest) | Member-facing H5 and WeChat Mini Program client | Vue 3, TypeScript, uni-app, Wot UI |
 
 Both client repositories integrate with the API and OpenAPI contracts provided by `admin9-api-laravel`.
+
+## Mobile Foundation
+
+[admin9-app-flutter](https://github.com/admin9-labs/admin9-app-flutter) is a derivable Android/iOS Flutter App Foundation with the Admin9 Design System. It centralizes platform adaptation, accessibility, brand identity, and machine-enforced quality gates without claiming a connected backend or finished business app.
 
 ## Extensions
 
